@@ -1,0 +1,169 @@
+/* ============================= */
+/* 1. RESET */
+/* ============================ */
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================*/
+/* 2. VARIABLES */
+/* ============================*/
+
+:root {
+  --clr-dark: hsl(0, 0%, 17%);
+  --clr-gray: hsl(0, 0%, 58%);
+  --clr-white: #fff;
+
+  --font-main: 'Rubik', sans-serif;
+}
+
+/* ============================= */
+/* 3. BASE STYLES */
+/* ============================= */
+
+body {
+  font-family: var(--font-main);
+  background-color: #f4f4f4;
+  min-height: 100vh;
+}
+
+/* ============================ */
+/* HEADER */
+/* ============================ */
+
+.header{
+    background-image: url("../images/pattern-bg-desktop.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    padding: 3rem 1rem 10rem;
+    position: relative;
+}
+
+.title{
+    color: white;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+/* ======================== */
+/* SEARCH BOX */
+/* ======================== */
+
+.search-box{
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.search-box input{
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    font-size: 18px;
+    outline: none;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.search-box button{
+    background-color: black;
+    border: none;
+    padding: 0 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    transition: background 0.3s;
+}
+
+.search-box button img{
+    width: 12px;
+    height: 12px;
+}
+
+.search-box button:hover{
+    background-color: #333;
+}
+
+/* ======================= */
+/* INFO CARD */
+/* ======================= */
+
+.info-card{
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    width: 90%;
+    max-width: 1100px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 270px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.info-item{
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.label{
+    color: var(--clr-gray);
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.value{
+    color: var(--clr-dark);
+    font-weight: 700;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+}
+
+/* ==================== */
+/* MAP */ 
+/* ==================== */
+
+#map{
+    height: calc(100vh - 250px);
+    width: 100%;
+    z-index: 1;
+}
+
+/*=========================*/
+/* DESKTOP */
+/* ========================*/
+
+@media(min-width: 768px){
+    .info-card{
+        display: flex;
+        justify-content: space-between;
+        text-align: left;
+        padding: 2rem;
+    }
+
+    .info-item{
+        flex: 1;
+        margin-bottom: 0;
+    }
+
+    .info-item:not(:last-child){
+        border-right: 1px solid #eee;
+        padding-right: 1rem;
+    }
+}

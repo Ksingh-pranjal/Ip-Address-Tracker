@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Tracker | Pranjal Singh</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    <!--Leaflet CSS-->
+     <link 
+        rel="stylesheet" 
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+    <!--Header-->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="title">IP Address Tracker</h1>
+
+            <!--SEARCH-->
+            <div class="search-box">
+                <input type="text"
+                    id="search-input"
+                    placeholder="Search for any IP address or domain"
+                />
+                <button id="search-btn">
+                    <img src="./images/icon-arrow.svg" alt="search">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!--INFO CARD-->
+    <section class="info-card">
+        <div class="info-item">
+            <p class="label">IP ADDRESS</p>
+            <p id="ip" class="value">192.212.174.101</p>
+        </div>
+
+        <div class="info-item">
+            <p class="label">LOCATION</p>
+            <p id="location" class="value">Brooklyn, NY 10001</p>
+        </div>
+
+        <div class="info-item">
+            <p class="label">TIMEZONE</p>
+            <p id="timezone" class="value">UTC -05:00</p>
+        </div>
+
+        <div class="info-item">
+            <p class="label">ISP</p>
+            <p id="isp" class="value">SpaceX Starlink</p>
+        </div>
+    </section>
+
+    <!--Map-->
+    <section id="map"></section>
+
+    <!--Footer-->
+    <footer class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+            Frontend Mentor
+        </a>.
+        Coded by <a href="#">Pranjal</a>.
+    </footer>
+
+    <!--Leaflet JS-->
+     <script 
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- Main JS -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
